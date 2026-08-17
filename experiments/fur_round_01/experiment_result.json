@@ -1,0 +1,50 @@
+﻿{
+    "source_path":  "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+    "test_zpr_path":  "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+    "stroke_path":  "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+    "z_intensity":  10.0,
+    "jobs":  [
+                 {
+                     "id":  "A_grayscale",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\A_grayscale.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\A_grayscale.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "B_detail_s060",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\B_detail_s060.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\B_detail_s060.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "C_detail_s080",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\C_detail_s080.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\C_detail_s080.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "D_detail_s100",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\D_detail_s100.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\D_detail_s100.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "E_detail_s080_invert",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\E_detail_s080_invert.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\E_detail_s080_invert.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "F_detail_s080_fade015",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\F_detail_s080_fade015.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\F_detail_s080_fade015.json",
+                     "render_bytes":  8162857
+                 }
+             ]
+}

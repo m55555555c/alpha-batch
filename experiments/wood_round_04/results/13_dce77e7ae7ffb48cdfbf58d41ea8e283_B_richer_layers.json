@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers.tif",
+  "test_zpr_path": "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+  "render_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\renders\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\results\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers.json",
+  "z_intensity": 10.0,
+  "stroke_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-14T18:26:34.897541+00:00"
+}

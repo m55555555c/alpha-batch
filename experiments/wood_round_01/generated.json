@@ -1,0 +1,563 @@
+{
+  "generated": [
+    {
+      "id": "01_06a8e7818448817df08ff927ab7d4b38",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\06a8e7818448817df08ff927ab7d4b38.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\01_06a8e7818448817df08ff927ab7d4b38.tif",
+      "source_dimensions": [
+        1200,
+        1600
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:01.006863+00:00"
+    },
+    {
+      "id": "02_0e396d39a12b5bcf82170ff53b95d12e",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\0e396d39a12b5bcf82170ff53b95d12e.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\02_0e396d39a12b5bcf82170ff53b95d12e.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:01.208952+00:00"
+    },
+    {
+      "id": "03_31316f336ef2d2c526455f814a9a2608",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\31316f336ef2d2c526455f814a9a2608.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\03_31316f336ef2d2c526455f814a9a2608.tif",
+      "source_dimensions": [
+        866,
+        1300
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:01.538102+00:00"
+    },
+    {
+      "id": "04_44450a281c03a47ebe2c4fec93ce980b",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\44450a281c03a47ebe2c4fec93ce980b.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\04_44450a281c03a47ebe2c4fec93ce980b.tif",
+      "source_dimensions": [
+        1200,
+        1200
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:01.939789+00:00"
+    },
+    {
+      "id": "05_513dbaac4882549a7015ae0c5148144d",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\513dbaac4882549a7015ae0c5148144d.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\05_513dbaac4882549a7015ae0c5148144d.tif",
+      "source_dimensions": [
+        684,
+        1024
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:02.130877+00:00"
+    },
+    {
+      "id": "06_599a1718ce079d6e74ff5d73d9457e2d",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\599a1718ce079d6e74ff5d73d9457e2d.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\06_599a1718ce079d6e74ff5d73d9457e2d.tif",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:02.711928+00:00"
+    },
+    {
+      "id": "07_77d749766b4f48e46e1fe6a7fce1fb49",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\77d749766b4f48e46e1fe6a7fce1fb49.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\07_77d749766b4f48e46e1fe6a7fce1fb49.tif",
+      "source_dimensions": [
+        675,
+        900
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:02.881420+00:00"
+    },
+    {
+      "id": "08_7b0dd051bb828b113eb69c4bb629c503",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\7b0dd051bb828b113eb69c4bb629c503.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\08_7b0dd051bb828b113eb69c4bb629c503.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:03.091016+00:00"
+    },
+    {
+      "id": "09_95859e7e5356db321bd765679fc1ed20",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\95859e7e5356db321bd765679fc1ed20.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\09_95859e7e5356db321bd765679fc1ed20.tif",
+      "source_dimensions": [
+        600,
+        891
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:03.376666+00:00"
+    },
+    {
+      "id": "10_a7189ec5441ea78cf62f82153af9904d",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\a7189ec5441ea78cf62f82153af9904d.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\10_a7189ec5441ea78cf62f82153af9904d.tif",
+      "source_dimensions": [
+        1200,
+        1600
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:04.427100+00:00"
+    },
+    {
+      "id": "11_c897d1d25105b95a2e802f79da5d1772",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\c897d1d25105b95a2e802f79da5d1772.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\11_c897d1d25105b95a2e802f79da5d1772.tif",
+      "source_dimensions": [
+        1200,
+        1800
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:05.625709+00:00"
+    },
+    {
+      "id": "12_d0c668be7c4333515ed21590b5cbdf90",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\d0c668be7c4333515ed21590b5cbdf90.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\12_d0c668be7c4333515ed21590b5cbdf90.tif",
+      "source_dimensions": [
+        632,
+        1264
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:06.062760+00:00"
+    },
+    {
+      "id": "13_dce77e7ae7ffb48cdfbf58d41ea8e283",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\Wood\\dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "method": "detail",
+      "preset": "wood",
+      "options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          3.0,
+          8.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.45,
+          0.3
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-14T17:44:06.479747+00:00"
+    }
+  ]
+}

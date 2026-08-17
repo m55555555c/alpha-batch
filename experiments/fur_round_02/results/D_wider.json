@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\alphas\\D_wider.tif",
+  "test_zpr_path": "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+  "render_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\renders\\D_wider.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\results\\D_wider.json",
+  "z_intensity": 10.0,
+  "stroke_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-13T17:08:07.866916+00:00"
+}

@@ -1,0 +1,168 @@
+{
+  "generated": [
+    {
+      "variant_id": "A_base100_detail100",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\A_base100_detail100.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "base_gain": 1.0,
+        "detail_gain": 1.0,
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.55,
+          0.3,
+          0.15
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ]
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-17T12:06:47.171954+00:00"
+    },
+    {
+      "variant_id": "B_base050_detail200",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\B_base050_detail200.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "base_gain": 0.5,
+        "detail_gain": 2.0,
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.55,
+          0.3,
+          0.15
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ]
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-17T12:06:47.229066+00:00"
+    },
+    {
+      "variant_id": "C_base025_detail300",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\C_base025_detail300.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "base_gain": 0.25,
+        "detail_gain": 3.0,
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.55,
+          0.3,
+          0.15
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ]
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-17T12:06:47.269684+00:00"
+    },
+    {
+      "variant_id": "D_base000_detail100",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\D_base000_detail100.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "base_gain": 0.0,
+        "detail_gain": 1.0,
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.55,
+          0.3,
+          0.15
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ]
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-17T12:06:47.308178+00:00"
+    }
+  ]
+}

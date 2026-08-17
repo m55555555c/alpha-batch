@@ -1,0 +1,109 @@
+﻿{
+    "experiment":  "wood_round_03",
+    "jobs":  [
+                 {
+                     "id":  "01_06a8e7818448817df08ff927ab7d4b38_wood_grain",
+                     "source_name":  "06a8e7818448817df08ff927ab7d4b38.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\01_06a8e7818448817df08ff927ab7d4b38_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\01_06a8e7818448817df08ff927ab7d4b38_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "02_0e396d39a12b5bcf82170ff53b95d12e_wood_grain",
+                     "source_name":  "0e396d39a12b5bcf82170ff53b95d12e.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\02_0e396d39a12b5bcf82170ff53b95d12e_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\02_0e396d39a12b5bcf82170ff53b95d12e_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "03_31316f336ef2d2c526455f814a9a2608_wood_grain",
+                     "source_name":  "31316f336ef2d2c526455f814a9a2608.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\03_31316f336ef2d2c526455f814a9a2608_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\03_31316f336ef2d2c526455f814a9a2608_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "04_44450a281c03a47ebe2c4fec93ce980b_wood_grain",
+                     "source_name":  "44450a281c03a47ebe2c4fec93ce980b.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\04_44450a281c03a47ebe2c4fec93ce980b_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\04_44450a281c03a47ebe2c4fec93ce980b_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "05_513dbaac4882549a7015ae0c5148144d_wood_bark",
+                     "source_name":  "513dbaac4882549a7015ae0c5148144d.jpg",
+                     "profile":  "wood_bark",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\05_513dbaac4882549a7015ae0c5148144d_wood_bark.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\05_513dbaac4882549a7015ae0c5148144d_wood_bark.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "06_599a1718ce079d6e74ff5d73d9457e2d_wood_grain",
+                     "source_name":  "599a1718ce079d6e74ff5d73d9457e2d.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\06_599a1718ce079d6e74ff5d73d9457e2d_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\06_599a1718ce079d6e74ff5d73d9457e2d_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "07_77d749766b4f48e46e1fe6a7fce1fb49_wood_grain",
+                     "source_name":  "77d749766b4f48e46e1fe6a7fce1fb49.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\07_77d749766b4f48e46e1fe6a7fce1fb49_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\07_77d749766b4f48e46e1fe6a7fce1fb49_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "08_7b0dd051bb828b113eb69c4bb629c503_wood_bark",
+                     "source_name":  "7b0dd051bb828b113eb69c4bb629c503.jpg",
+                     "profile":  "wood_bark",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\08_7b0dd051bb828b113eb69c4bb629c503_wood_bark.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\08_7b0dd051bb828b113eb69c4bb629c503_wood_bark.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "09_95859e7e5356db321bd765679fc1ed20_wood_grain",
+                     "source_name":  "95859e7e5356db321bd765679fc1ed20.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\09_95859e7e5356db321bd765679fc1ed20_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\09_95859e7e5356db321bd765679fc1ed20_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "10_a7189ec5441ea78cf62f82153af9904d_wood_bark",
+                     "source_name":  "a7189ec5441ea78cf62f82153af9904d.jpg",
+                     "profile":  "wood_bark",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\10_a7189ec5441ea78cf62f82153af9904d_wood_bark.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\10_a7189ec5441ea78cf62f82153af9904d_wood_bark.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "11_c897d1d25105b95a2e802f79da5d1772_wood_grain",
+                     "source_name":  "c897d1d25105b95a2e802f79da5d1772.jpg",
+                     "profile":  "wood_grain",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\11_c897d1d25105b95a2e802f79da5d1772_wood_grain.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\11_c897d1d25105b95a2e802f79da5d1772_wood_grain.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "12_d0c668be7c4333515ed21590b5cbdf90_wood_bark",
+                     "source_name":  "d0c668be7c4333515ed21590b5cbdf90.jpg",
+                     "profile":  "wood_bark",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\12_d0c668be7c4333515ed21590b5cbdf90_wood_bark.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\12_d0c668be7c4333515ed21590b5cbdf90_wood_bark.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "13_dce77e7ae7ffb48cdfbf58d41ea8e283_wood_bark",
+                     "source_name":  "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+                     "profile":  "wood_bark",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_wood_bark.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_03\\renders\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_wood_bark.png",
+                     "success":  true
+                 }
+             ]
+}

@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\alphas\\E_detail_s080_invert.tif",
+  "test_zpr_path": "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+  "render_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\renders\\E_detail_s080_invert.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_01\\results\\E_detail_s080_invert.json",
+  "z_intensity": 10.0,
+  "stroke_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-13T17:00:28.982560+00:00"
+}

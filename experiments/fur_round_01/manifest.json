@@ -1,0 +1,16 @@
+{
+  "source_path": "input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "variants": [
+    {"id": "A_grayscale", "method": "grayscale", "preset": "fur", "strength": 1.0, "invert": false, "edge_fade": 0.08},
+    {"id": "B_detail_s060", "method": "detail", "preset": "fur", "strength": 0.6, "invert": false, "edge_fade": 0.08},
+    {"id": "C_detail_s080", "method": "detail", "preset": "fur", "strength": 0.8, "invert": false, "edge_fade": 0.08},
+    {"id": "D_detail_s100", "method": "detail", "preset": "fur", "strength": 1.0, "invert": false, "edge_fade": 0.08},
+    {"id": "E_detail_s080_invert", "method": "detail", "preset": "fur", "strength": 0.8, "invert": true, "edge_fade": 0.08},
+    {"id": "F_detail_s080_fade015", "method": "detail", "preset": "fur", "strength": 0.8, "invert": false, "edge_fade": 0.15}
+  ]
+}

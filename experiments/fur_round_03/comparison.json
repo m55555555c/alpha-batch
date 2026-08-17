@@ -1,0 +1,51 @@
+{
+  "method": {
+    "renders": "absolute pixel difference after conversion to 8-bit luminance, matching Round 02",
+    "alphas": "absolute native 16-bit single-channel pixel difference",
+    "baseline": "A_base100_detail100"
+  },
+  "renders_8bit_luminance": {
+    "A_base100_detail100": {
+      "mean_absolute_difference": 0.0,
+      "rmse": 0.0,
+      "maximum_pixel_difference": 0
+    },
+    "B_base050_detail200": {
+      "mean_absolute_difference": 0.41477600730442976,
+      "rmse": 1.1301800446467036,
+      "maximum_pixel_difference": 23
+    },
+    "C_base025_detail300": {
+      "mean_absolute_difference": 0.6898279188265787,
+      "rmse": 1.998886998123624,
+      "maximum_pixel_difference": 43
+    },
+    "D_base000_detail100": {
+      "mean_absolute_difference": 0.9647553899622997,
+      "rmse": 2.87249691265197,
+      "maximum_pixel_difference": 62
+    }
+  },
+  "alphas_16bit": {
+    "A_base100_detail100": {
+      "mean_absolute_difference": 0.0,
+      "rmse": 0.0,
+      "maximum_pixel_difference": 0
+    },
+    "B_base050_detail200": {
+      "mean_absolute_difference": 909.8621298701298,
+      "rmse": 1246.2846210869766,
+      "maximum_pixel_difference": 5988
+    },
+    "C_base025_detail300": {
+      "mean_absolute_difference": 1695.592677988678,
+      "rmse": 2321.63444633594,
+      "maximum_pixel_difference": 11132
+    },
+    "D_base000_detail100": {
+      "mean_absolute_difference": 2487.13753979354,
+      "rmse": 3403.330101011784,
+      "maximum_pixel_difference": 16565
+    }
+  }
+}

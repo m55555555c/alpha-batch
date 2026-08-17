@@ -1,0 +1,42 @@
+﻿{
+    "experiment":  "fur_round_03",
+    "source_path":  "input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+    "test_zpr_path":  "ZBrushProject.zpr",
+    "stroke_path":  "zbrush_automation\\config\\alpha_test_stroke.txt",
+    "z_intensity":  10.0,
+    "fixed_options":  {
+                          "strength":  0.8,
+                          "invert":  false,
+                          "edge_fade":  0.15
+                      },
+    "jobs":  [
+                 {
+                     "id":  "A_base100_detail100",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\A_base100_detail100.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\renders\\A_base100_detail100.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\results\\A_base100_detail100.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "B_base050_detail200",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\B_base050_detail200.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\renders\\B_base050_detail200.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\results\\B_base050_detail200.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "C_base025_detail300",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\C_base025_detail300.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\renders\\C_base025_detail300.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\results\\C_base025_detail300.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "D_base000_detail100",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\alphas\\D_base000_detail100.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\renders\\D_base000_detail100.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_03\\results\\D_base000_detail100.json",
+                     "success":  true
+                 }
+             ]
+}

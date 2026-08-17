@@ -1,0 +1,11 @@
+{
+  "source_dir": "input\\Wood",
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "method": "detail",
+  "preset": "wood",
+  "options": {"strength": 0.8, "invert": false, "edge_fade": 0.15}
+}

@@ -1,0 +1,9 @@
+{
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "alpha_path": "output\\8aae23b2969255fbb8caacd399255a7a.tif",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "output_render_path": "zbrush_automation\\results\\fur_test.png",
+  "result_json_path": "zbrush_automation\\results\\result.json",
+  "z_intensity": 10.0,
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt"
+}

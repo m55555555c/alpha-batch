@@ -1,0 +1,424 @@
+{
+  "generated": [
+    {
+      "id": "06a8e7818448817df08ff927ab7d4b38_grain",
+      "source_name": "06a8e7818448817df08ff927ab7d4b38.jpg",
+      "profile": "grain",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\06a8e7818448817df08ff927ab7d4b38_grain.tif",
+      "source_dimensions": [
+        1200,
+        1600
+      ],
+      "parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          2.5,
+          6.0,
+          14.0
+        ],
+        "detail_weights": [
+          0.2,
+          0.35,
+          0.3,
+          0.15
+        ],
+        "base_gain": 0.35,
+        "detail_gain": 1.2,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "06a8e7818448817df08ff927ab7d4b38_balanced",
+      "source_name": "06a8e7818448817df08ff927ab7d4b38.jpg",
+      "profile": "balanced",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\06a8e7818448817df08ff927ab7d4b38_balanced.tif",
+      "source_dimensions": [
+        1200,
+        1600
+      ],
+      "parameters": {
+        "denoise_sigma": 1.0,
+        "illumination_sigma": 56.0,
+        "detail_scales": [
+          1.5,
+          4.0,
+          10.0,
+          24.0
+        ],
+        "detail_weights": [
+          0.1,
+          0.25,
+          0.35,
+          0.3
+        ],
+        "base_gain": 0.45,
+        "detail_gain": 1.0,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "06a8e7818448817df08ff927ab7d4b38_bark",
+      "source_name": "06a8e7818448817df08ff927ab7d4b38.jpg",
+      "profile": "bark",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\06a8e7818448817df08ff927ab7d4b38_bark.tif",
+      "source_dimensions": [
+        1200,
+        1600
+      ],
+      "parameters": {
+        "denoise_sigma": 1.3,
+        "illumination_sigma": 80.0,
+        "detail_scales": [
+          2.0,
+          6.0,
+          16.0,
+          40.0
+        ],
+        "detail_weights": [
+          0.05,
+          0.15,
+          0.4,
+          0.4
+        ],
+        "base_gain": 0.7,
+        "detail_gain": 0.9,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "513dbaac4882549a7015ae0c5148144d_grain",
+      "source_name": "513dbaac4882549a7015ae0c5148144d.jpg",
+      "profile": "grain",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\513dbaac4882549a7015ae0c5148144d_grain.tif",
+      "source_dimensions": [
+        684,
+        1024
+      ],
+      "parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          2.5,
+          6.0,
+          14.0
+        ],
+        "detail_weights": [
+          0.2,
+          0.35,
+          0.3,
+          0.15
+        ],
+        "base_gain": 0.35,
+        "detail_gain": 1.2,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "513dbaac4882549a7015ae0c5148144d_balanced",
+      "source_name": "513dbaac4882549a7015ae0c5148144d.jpg",
+      "profile": "balanced",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\513dbaac4882549a7015ae0c5148144d_balanced.tif",
+      "source_dimensions": [
+        684,
+        1024
+      ],
+      "parameters": {
+        "denoise_sigma": 1.0,
+        "illumination_sigma": 56.0,
+        "detail_scales": [
+          1.5,
+          4.0,
+          10.0,
+          24.0
+        ],
+        "detail_weights": [
+          0.1,
+          0.25,
+          0.35,
+          0.3
+        ],
+        "base_gain": 0.45,
+        "detail_gain": 1.0,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "513dbaac4882549a7015ae0c5148144d_bark",
+      "source_name": "513dbaac4882549a7015ae0c5148144d.jpg",
+      "profile": "bark",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\513dbaac4882549a7015ae0c5148144d_bark.tif",
+      "source_dimensions": [
+        684,
+        1024
+      ],
+      "parameters": {
+        "denoise_sigma": 1.3,
+        "illumination_sigma": 80.0,
+        "detail_scales": [
+          2.0,
+          6.0,
+          16.0,
+          40.0
+        ],
+        "detail_weights": [
+          0.05,
+          0.15,
+          0.4,
+          0.4
+        ],
+        "base_gain": 0.7,
+        "detail_gain": 0.9,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "95859e7e5356db321bd765679fc1ed20_grain",
+      "source_name": "95859e7e5356db321bd765679fc1ed20.jpg",
+      "profile": "grain",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\95859e7e5356db321bd765679fc1ed20_grain.tif",
+      "source_dimensions": [
+        600,
+        891
+      ],
+      "parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          2.5,
+          6.0,
+          14.0
+        ],
+        "detail_weights": [
+          0.2,
+          0.35,
+          0.3,
+          0.15
+        ],
+        "base_gain": 0.35,
+        "detail_gain": 1.2,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "95859e7e5356db321bd765679fc1ed20_balanced",
+      "source_name": "95859e7e5356db321bd765679fc1ed20.jpg",
+      "profile": "balanced",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\95859e7e5356db321bd765679fc1ed20_balanced.tif",
+      "source_dimensions": [
+        600,
+        891
+      ],
+      "parameters": {
+        "denoise_sigma": 1.0,
+        "illumination_sigma": 56.0,
+        "detail_scales": [
+          1.5,
+          4.0,
+          10.0,
+          24.0
+        ],
+        "detail_weights": [
+          0.1,
+          0.25,
+          0.35,
+          0.3
+        ],
+        "base_gain": 0.45,
+        "detail_gain": 1.0,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "95859e7e5356db321bd765679fc1ed20_bark",
+      "source_name": "95859e7e5356db321bd765679fc1ed20.jpg",
+      "profile": "bark",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\95859e7e5356db321bd765679fc1ed20_bark.tif",
+      "source_dimensions": [
+        600,
+        891
+      ],
+      "parameters": {
+        "denoise_sigma": 1.3,
+        "illumination_sigma": 80.0,
+        "detail_scales": [
+          2.0,
+          6.0,
+          16.0,
+          40.0
+        ],
+        "detail_weights": [
+          0.05,
+          0.15,
+          0.4,
+          0.4
+        ],
+        "base_gain": 0.7,
+        "detail_gain": 0.9,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "dce77e7ae7ffb48cdfbf58d41ea8e283_grain",
+      "source_name": "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+      "profile": "grain",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\dce77e7ae7ffb48cdfbf58d41ea8e283_grain.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "parameters": {
+        "denoise_sigma": 0.8,
+        "illumination_sigma": 40.0,
+        "detail_scales": [
+          1.0,
+          2.5,
+          6.0,
+          14.0
+        ],
+        "detail_weights": [
+          0.2,
+          0.35,
+          0.3,
+          0.15
+        ],
+        "base_gain": 0.35,
+        "detail_gain": 1.2,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "dce77e7ae7ffb48cdfbf58d41ea8e283_balanced",
+      "source_name": "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+      "profile": "balanced",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\dce77e7ae7ffb48cdfbf58d41ea8e283_balanced.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "parameters": {
+        "denoise_sigma": 1.0,
+        "illumination_sigma": 56.0,
+        "detail_scales": [
+          1.5,
+          4.0,
+          10.0,
+          24.0
+        ],
+        "detail_weights": [
+          0.1,
+          0.25,
+          0.35,
+          0.3
+        ],
+        "base_gain": 0.45,
+        "detail_gain": 1.0,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    },
+    {
+      "id": "dce77e7ae7ffb48cdfbf58d41ea8e283_bark",
+      "source_name": "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+      "profile": "bark",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\dce77e7ae7ffb48cdfbf58d41ea8e283_bark.tif",
+      "source_dimensions": [
+        736,
+        981
+      ],
+      "parameters": {
+        "denoise_sigma": 1.3,
+        "illumination_sigma": 80.0,
+        "detail_scales": [
+          2.0,
+          6.0,
+          16.0,
+          40.0
+        ],
+        "detail_weights": [
+          0.05,
+          0.15,
+          0.4,
+          0.4
+        ],
+        "base_gain": 0.7,
+        "detail_gain": 0.9,
+        "percentiles": [
+          1.5,
+          98.5
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      }
+    }
+  ]
+}

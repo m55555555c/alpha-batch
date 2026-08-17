@@ -1,0 +1,117 @@
+﻿{
+    "experiment":  "wood_round_01",
+    "method":  "detail",
+    "preset":  "wood",
+    "options":  {
+                    "strength":  0.8,
+                    "invert":  false,
+                    "edge_fade":  0.15
+                },
+    "z_intensity":  10.0,
+    "jobs":  [
+                 {
+                     "id":  "01_06a8e7818448817df08ff927ab7d4b38",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\06a8e7818448817df08ff927ab7d4b38.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\01_06a8e7818448817df08ff927ab7d4b38.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\01_06a8e7818448817df08ff927ab7d4b38.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\01_06a8e7818448817df08ff927ab7d4b38.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "02_0e396d39a12b5bcf82170ff53b95d12e",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\0e396d39a12b5bcf82170ff53b95d12e.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\02_0e396d39a12b5bcf82170ff53b95d12e.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\02_0e396d39a12b5bcf82170ff53b95d12e.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\02_0e396d39a12b5bcf82170ff53b95d12e.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "03_31316f336ef2d2c526455f814a9a2608",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\31316f336ef2d2c526455f814a9a2608.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\03_31316f336ef2d2c526455f814a9a2608.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\03_31316f336ef2d2c526455f814a9a2608.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\03_31316f336ef2d2c526455f814a9a2608.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "04_44450a281c03a47ebe2c4fec93ce980b",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\44450a281c03a47ebe2c4fec93ce980b.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\04_44450a281c03a47ebe2c4fec93ce980b.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\04_44450a281c03a47ebe2c4fec93ce980b.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\04_44450a281c03a47ebe2c4fec93ce980b.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "05_513dbaac4882549a7015ae0c5148144d",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\513dbaac4882549a7015ae0c5148144d.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\05_513dbaac4882549a7015ae0c5148144d.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\05_513dbaac4882549a7015ae0c5148144d.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\05_513dbaac4882549a7015ae0c5148144d.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "06_599a1718ce079d6e74ff5d73d9457e2d",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\599a1718ce079d6e74ff5d73d9457e2d.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\06_599a1718ce079d6e74ff5d73d9457e2d.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\06_599a1718ce079d6e74ff5d73d9457e2d.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\06_599a1718ce079d6e74ff5d73d9457e2d.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "07_77d749766b4f48e46e1fe6a7fce1fb49",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\77d749766b4f48e46e1fe6a7fce1fb49.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\07_77d749766b4f48e46e1fe6a7fce1fb49.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\07_77d749766b4f48e46e1fe6a7fce1fb49.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\07_77d749766b4f48e46e1fe6a7fce1fb49.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "08_7b0dd051bb828b113eb69c4bb629c503",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\7b0dd051bb828b113eb69c4bb629c503.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\08_7b0dd051bb828b113eb69c4bb629c503.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\08_7b0dd051bb828b113eb69c4bb629c503.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\08_7b0dd051bb828b113eb69c4bb629c503.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "09_95859e7e5356db321bd765679fc1ed20",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\95859e7e5356db321bd765679fc1ed20.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\09_95859e7e5356db321bd765679fc1ed20.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\09_95859e7e5356db321bd765679fc1ed20.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\09_95859e7e5356db321bd765679fc1ed20.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "10_a7189ec5441ea78cf62f82153af9904d",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\a7189ec5441ea78cf62f82153af9904d.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\10_a7189ec5441ea78cf62f82153af9904d.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\10_a7189ec5441ea78cf62f82153af9904d.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\10_a7189ec5441ea78cf62f82153af9904d.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "11_c897d1d25105b95a2e802f79da5d1772",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\c897d1d25105b95a2e802f79da5d1772.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\11_c897d1d25105b95a2e802f79da5d1772.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\11_c897d1d25105b95a2e802f79da5d1772.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\11_c897d1d25105b95a2e802f79da5d1772.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "12_d0c668be7c4333515ed21590b5cbdf90",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\d0c668be7c4333515ed21590b5cbdf90.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\12_d0c668be7c4333515ed21590b5cbdf90.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\12_d0c668be7c4333515ed21590b5cbdf90.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\12_d0c668be7c4333515ed21590b5cbdf90.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "13_dce77e7ae7ffb48cdfbf58d41ea8e283",
+                     "source_path":  "D:\\Dropbox\\alpha-batch\\input\\Wood\\dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\renders\\13_dce77e7ae7ffb48cdfbf58d41ea8e283.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_01\\results\\13_dce77e7ae7ffb48cdfbf58d41ea8e283.json",
+                     "success":  true
+                 }
+             ]
+}

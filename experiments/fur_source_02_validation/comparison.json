@@ -1,0 +1,96 @@
+{
+  "method": {
+    "renders": "absolute pixel difference after conversion to 8-bit luminance",
+    "alphas": "absolute native 16-bit single-channel pixel difference",
+    "references": [
+      "A_raw_grayscale",
+      "B_base_only"
+    ]
+  },
+  "paths": {
+    "A_raw_grayscale": {
+      "alpha": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\A_raw_grayscale.tif",
+      "render": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\renders\\A_raw_grayscale.png"
+    },
+    "B_base_only": {
+      "alpha": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\B_base_only.tif",
+      "render": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\renders\\B_base_only.png"
+    },
+    "C_previous_full_pipeline": {
+      "alpha": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\alphas\\detail_fur_s080_fade015.tif",
+      "render": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\renders\\detail_fur_s080_fade015.png"
+    }
+  },
+  "renders_8bit_luminance": {
+    "against_A_raw_grayscale": {
+      "A_raw_grayscale": {
+        "mean_absolute_difference": 0.0,
+        "rmse": 0.0,
+        "maximum_pixel_difference": 0
+      },
+      "B_base_only": {
+        "mean_absolute_difference": 0.9603016758953817,
+        "rmse": 2.756640740061912,
+        "maximum_pixel_difference": 30
+      },
+      "C_previous_full_pipeline": {
+        "mean_absolute_difference": 1.0641088890197927,
+        "rmse": 3.0771594889987672,
+        "maximum_pixel_difference": 35
+      }
+    },
+    "against_B_base_only": {
+      "A_raw_grayscale": {
+        "mean_absolute_difference": 0.9603016758953817,
+        "rmse": 2.756640740061912,
+        "maximum_pixel_difference": 30
+      },
+      "B_base_only": {
+        "mean_absolute_difference": 0.0,
+        "rmse": 0.0,
+        "maximum_pixel_difference": 0
+      },
+      "C_previous_full_pipeline": {
+        "mean_absolute_difference": 0.2640459324929312,
+        "rmse": 0.6641881932521896,
+        "maximum_pixel_difference": 14
+      }
+    }
+  },
+  "alphas_16bit": {
+    "against_A_raw_grayscale": {
+      "A_raw_grayscale": {
+        "mean_absolute_difference": 0.0,
+        "rmse": 0.0,
+        "maximum_pixel_difference": 0
+      },
+      "B_base_only": {
+        "mean_absolute_difference": 7160.948933333333,
+        "rmse": 9530.453757053307,
+        "maximum_pixel_difference": 25950
+      },
+      "C_previous_full_pipeline": {
+        "mean_absolute_difference": 7220.27964074074,
+        "rmse": 9564.506386192961,
+        "maximum_pixel_difference": 26497
+      }
+    },
+    "against_B_base_only": {
+      "A_raw_grayscale": {
+        "mean_absolute_difference": 7160.948933333333,
+        "rmse": 9530.453757053307,
+        "maximum_pixel_difference": 25950
+      },
+      "B_base_only": {
+        "mean_absolute_difference": 0.0,
+        "rmse": 0.0,
+        "maximum_pixel_difference": 0
+      },
+      "C_previous_full_pipeline": {
+        "mean_absolute_difference": 506.1717537037037,
+        "rmse": 708.6925316331425,
+        "maximum_pixel_difference": 4128
+      }
+    }
+  }
+}

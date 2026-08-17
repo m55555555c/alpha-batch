@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+build/
+dist/
+*.spec
+!alpha-batch.spec
+
+# Local source material and generated application artifacts.
+input/
+output/
+failed/
+
+# Large ZBrush and image-editing project files.
+*.zpr
+*.psd
+
+# Preserve experiment scripts, configuration, metadata, and documentation,
+# but keep generated Alpha and render images out of Git.
+experiments/**/alphas/
+experiments/**/renders/
+zbrush_automation/results/*.png

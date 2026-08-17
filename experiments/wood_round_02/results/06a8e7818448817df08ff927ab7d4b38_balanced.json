@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\alphas\\06a8e7818448817df08ff927ab7d4b38_balanced.tif",
+  "test_zpr_path": "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+  "render_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\renders\\06a8e7818448817df08ff927ab7d4b38_balanced.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_02\\results\\06a8e7818448817df08ff927ab7d4b38_balanced.json",
+  "z_intensity": 10.0,
+  "stroke_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-14T17:52:05.247949+00:00"
+}

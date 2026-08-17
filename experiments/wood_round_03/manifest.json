@@ -1,0 +1,24 @@
+{
+  "source_dir": "input\\Wood",
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "options": {"strength": 0.8, "invert": false, "edge_fade": 0.15},
+  "assignments": {
+    "06a8e7818448817df08ff927ab7d4b38.jpg": "wood_grain",
+    "0e396d39a12b5bcf82170ff53b95d12e.jpg": "wood_grain",
+    "31316f336ef2d2c526455f814a9a2608.jpg": "wood_grain",
+    "44450a281c03a47ebe2c4fec93ce980b.jpg": "wood_grain",
+    "513dbaac4882549a7015ae0c5148144d.jpg": "wood_bark",
+    "599a1718ce079d6e74ff5d73d9457e2d.jpg": "wood_grain",
+    "77d749766b4f48e46e1fe6a7fce1fb49.jpg": "wood_grain",
+    "7b0dd051bb828b113eb69c4bb629c503.jpg": "wood_bark",
+    "95859e7e5356db321bd765679fc1ed20.jpg": "wood_grain",
+    "a7189ec5441ea78cf62f82153af9904d.jpg": "wood_bark",
+    "c897d1d25105b95a2e802f79da5d1772.jpg": "wood_grain",
+    "d0c668be7c4333515ed21590b5cbdf90.jpg": "wood_bark",
+    "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg": "wood_bark"
+  }
+}

@@ -1,0 +1,41 @@
+﻿{
+    "source_path":  "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+    "test_zpr_path":  "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+    "stroke_path":  "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+    "z_intensity":  10.0,
+    "fixed_options":  {
+                          "strength":  0.8,
+                          "invert":  false,
+                          "edge_fade":  0.15
+                      },
+    "jobs":  [
+                 {
+                     "id":  "A_current",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\renders\\A_current.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\results\\A_current.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "B_balanced",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\renders\\B_balanced.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\results\\B_balanced.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "C_less_fine",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\renders\\C_less_fine.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\results\\C_less_fine.json",
+                     "render_bytes":  8162857
+                 },
+                 {
+                     "id":  "D_wider",
+                     "success":  true,
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\renders\\D_wider.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\results\\D_wider.json",
+                     "render_bytes":  8162857
+                 }
+             ]
+}

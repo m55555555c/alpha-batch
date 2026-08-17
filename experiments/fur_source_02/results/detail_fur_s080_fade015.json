@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\alphas\\detail_fur_s080_fade015.tif",
+  "test_zpr_path": "D:\\Dropbox\\alpha-batch\\ZBrushProject.zpr",
+  "render_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\renders\\detail_fur_s080_fade015.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\results\\detail_fur_s080_fade015.json",
+  "z_intensity": 10.0,
+  "stroke_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\config\\alpha_test_stroke.txt",
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-13T17:45:03.754279+00:00"
+}

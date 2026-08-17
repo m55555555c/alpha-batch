@@ -1,0 +1,168 @@
+{
+  "generated": [
+    {
+      "variant_id": "A_current",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\alphas\\A_current.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.55,
+          0.3,
+          0.15
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-13T17:07:06.302259+00:00"
+    },
+    {
+      "variant_id": "B_balanced",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\alphas\\B_balanced.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.4,
+          0.4,
+          0.2
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-13T17:07:06.453352+00:00"
+    },
+    {
+      "variant_id": "C_less_fine",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\alphas\\C_less_fine.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          0.8,
+          1.8,
+          4.0
+        ],
+        "detail_weights": [
+          0.25,
+          0.5,
+          0.25
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-13T17:07:06.604441+00:00"
+    },
+    {
+      "variant_id": "D_wider",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_02\\alphas\\D_wider.tif",
+      "source_dimensions": [
+        650,
+        1155
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "backend_parameters": {
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "detail_scales": [
+          1.0,
+          2.5,
+          5.0
+        ],
+        "detail_weights": [
+          0.35,
+          0.45,
+          0.2
+        ],
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15,
+        "strength": 0.8,
+        "invert": false
+      },
+      "height_dtype_before_export": "float32",
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-13T17:07:06.765030+00:00"
+    }
+  ]
+}

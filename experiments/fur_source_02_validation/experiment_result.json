@@ -1,0 +1,36 @@
+﻿{
+    "experiment":  "fur_source_02_validation",
+    "source_path":  "input\\11109395f64cba0b4e8c791fd5fb2494.jpg",
+    "test_zpr_path":  "ZBrushProject.zpr",
+    "stroke_path":  "zbrush_automation\\config\\alpha_test_stroke.txt",
+    "z_intensity":  10.0,
+    "fixed_options":  {
+                          "strength":  0.8,
+                          "invert":  false,
+                          "edge_fade":  0.15
+                      },
+    "jobs":  [
+                 {
+                     "id":  "A_raw_grayscale",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\A_raw_grayscale.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\renders\\A_raw_grayscale.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\results\\A_raw_grayscale.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "B_base_only",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\B_base_only.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\renders\\B_base_only.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\results\\B_base_only.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "C_previous_full_pipeline",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\alphas\\detail_fur_s080_fade015.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\renders\\detail_fur_s080_fade015.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02\\results\\detail_fur_s080_fade015.json",
+                     "success":  true,
+                     "reused":  true
+                 }
+             ]
+}

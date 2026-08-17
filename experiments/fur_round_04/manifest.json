@@ -1,0 +1,15 @@
+{
+  "source_path": "input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "fixed_options": {"strength": 0.8, "invert": false, "edge_fade": 0.15},
+  "variants": [
+    {"id": "A_raw_grayscale", "kind": "grayscale"},
+    {"id": "B_base_only", "kind": "detail_blend", "base_gain": 1.0, "detail_gain": 0.0},
+    {"id": "C_current_pipeline", "kind": "detail_blend", "base_gain": 1.0, "detail_gain": 1.0},
+    {"id": "D_light_detail", "kind": "detail_blend", "base_gain": 1.0, "detail_gain": 0.25}
+  ]
+}

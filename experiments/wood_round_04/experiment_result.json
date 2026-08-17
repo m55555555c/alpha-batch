@@ -1,0 +1,21 @@
+﻿{
+    "experiment":  "wood_round_04",
+    "jobs":  [
+                 {
+                     "id":  "13_dce77e7ae7ffb48cdfbf58d41ea8e283_A_current",
+                     "source_name":  "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+                     "variant":  "A_current",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_A_current.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\renders\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_A_current.png",
+                     "success":  true
+                 },
+                 {
+                     "id":  "13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers",
+                     "source_name":  "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg",
+                     "variant":  "B_richer_layers",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\alphas\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\wood_round_04\\renders\\13_dce77e7ae7ffb48cdfbf58d41ea8e283_B_richer_layers.png",
+                     "success":  true
+                 }
+             ]
+}

@@ -1,0 +1,42 @@
+﻿{
+    "experiment":  "fur_round_04",
+    "source_path":  "input\\8aae23b2969255fbb8caacd399255a7a.jpg",
+    "test_zpr_path":  "ZBrushProject.zpr",
+    "stroke_path":  "zbrush_automation\\config\\alpha_test_stroke.txt",
+    "z_intensity":  10.0,
+    "fixed_options":  {
+                          "strength":  0.8,
+                          "invert":  false,
+                          "edge_fade":  0.15
+                      },
+    "jobs":  [
+                 {
+                     "id":  "A_raw_grayscale",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\alphas\\A_raw_grayscale.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\renders\\A_raw_grayscale.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\results\\A_raw_grayscale.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "B_base_only",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\alphas\\B_base_only.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\renders\\B_base_only.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\results\\B_base_only.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "C_current_pipeline",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\alphas\\C_current_pipeline.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\renders\\C_current_pipeline.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\results\\C_current_pipeline.json",
+                     "success":  true
+                 },
+                 {
+                     "id":  "D_light_detail",
+                     "alpha_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\alphas\\D_light_detail.tif",
+                     "render_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\renders\\D_light_detail.png",
+                     "result_path":  "D:\\Dropbox\\alpha-batch\\experiments\\fur_round_04\\results\\D_light_detail.json",
+                     "success":  true
+                 }
+             ]
+}

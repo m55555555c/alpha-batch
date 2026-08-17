@@ -1,0 +1,19 @@
+{
+  "source_path": "input\\11109395f64cba0b4e8c791fd5fb2494.jpg",
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "fixed_options": {"strength": 0.8, "invert": false, "edge_fade": 0.15},
+  "generated_variants": [
+    {"id": "A_raw_grayscale", "kind": "grayscale"},
+    {"id": "B_base_only", "kind": "base_only"}
+  ],
+  "existing_baseline": {
+    "id": "C_previous_full_pipeline",
+    "alpha_path": "experiments\\fur_source_02\\alphas\\detail_fur_s080_fade015.tif",
+    "render_path": "experiments\\fur_source_02\\renders\\detail_fur_s080_fade015.png",
+    "result_path": "experiments\\fur_source_02\\results\\detail_fur_s080_fade015.json"
+  }
+}

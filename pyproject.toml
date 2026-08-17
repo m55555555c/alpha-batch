@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alpha-batch"
+version = "0.2.0"
+description = "Batch generation of 16-bit ZBrush sculpting alphas from photographs"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "Pillow>=12.1,<13",
+    "numpy>=2.3,<3",
+    "scipy>=1.16,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10"]
+build = ["pyinstaller>=6.16,<7"]
+
+[project.scripts]
+alpha-batch = "alpha_batch.cli:main"
+alpha-batch-gui = "alpha_batch.gui:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

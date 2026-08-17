@@ -1,0 +1,60 @@
+{
+  "generated": [
+    {
+      "variant_id": "A_raw_grayscale",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\11109395f64cba0b4e8c791fd5fb2494.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\A_raw_grayscale.tif",
+      "source_dimensions": [
+        900,
+        1200
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "kind": "existing_grayscale_backend",
+        "edge_fade": 0.15
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.3109440207481384,
+        0.897961437702179
+      ],
+      "generated_at_utc": "2026-08-17T12:48:35.977555+00:00"
+    },
+    {
+      "variant_id": "B_base_only",
+      "source_path": "D:\\Dropbox\\alpha-batch\\input\\11109395f64cba0b4e8c791fd5fb2494.jpg",
+      "alpha_path": "D:\\Dropbox\\alpha-batch\\experiments\\fur_source_02_validation\\alphas\\B_base_only.tif",
+      "source_dimensions": [
+        900,
+        1200
+      ],
+      "fixed_options": {
+        "strength": 0.8,
+        "invert": false,
+        "edge_fade": 0.15
+      },
+      "parameters": {
+        "kind": "illumination_removed_base_only",
+        "denoise_sigma": 0.6,
+        "illumination_sigma": 32.0,
+        "percentiles": [
+          1.0,
+          99.0
+        ],
+        "edge_fade": 0.15
+      },
+      "height_dtype_before_export": "float32",
+      "height_finite": true,
+      "height_range_before_export": [
+        0.09999999403953552,
+        0.8999999761581421
+      ],
+      "generated_at_utc": "2026-08-17T12:48:36.056082+00:00"
+    }
+  ]
+}

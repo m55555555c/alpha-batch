@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "input_alpha_path": "D:\\Dropbox\\alpha-batch\\output\\8aae23b2969255fbb8caacd399255a7a.tif",
+  "test_zpr_path": "C:\\Program Files\\Maxon ZBrush 2026\\ZProjects\\ThickPlane.ZPR",
+  "render_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\results\\fur_test.png",
+  "result_json_path": "D:\\Dropbox\\alpha-batch\\zbrush_automation\\results\\result.json",
+  "z_intensity": 10.0,
+  "stroke_path": null,
+  "zbrush_version": 2026.0009765625,
+  "error": null,
+  "finished_at_utc": "2026-08-13T15:53:36.465490+00:00"
+}

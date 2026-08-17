@@ -1,0 +1,44 @@
+{
+  "source_dir": "input\\Wood",
+  "source_names": [
+    "06a8e7818448817df08ff927ab7d4b38.jpg",
+    "513dbaac4882549a7015ae0c5148144d.jpg",
+    "95859e7e5356db321bd765679fc1ed20.jpg",
+    "dce77e7ae7ffb48cdfbf58d41ea8e283.jpg"
+  ],
+  "zbrush_executable": "C:\\Program Files\\Maxon ZBrush 2026\\ZBrush.exe",
+  "zbrush_script": "zbrush_automation\\scripts\\test_alpha.py",
+  "test_zpr_path": "ZBrushProject.zpr",
+  "stroke_path": "zbrush_automation\\config\\alpha_test_stroke.txt",
+  "z_intensity": 10.0,
+  "options": {"strength": 0.8, "invert": false, "edge_fade": 0.15},
+  "profiles": [
+    {
+      "id": "grain",
+      "denoise_sigma": 0.8,
+      "illumination_sigma": 40.0,
+      "detail_scales": [1.0, 2.5, 6.0, 14.0],
+      "detail_weights": [0.20, 0.35, 0.30, 0.15],
+      "base_gain": 0.35,
+      "detail_gain": 1.2
+    },
+    {
+      "id": "balanced",
+      "denoise_sigma": 1.0,
+      "illumination_sigma": 56.0,
+      "detail_scales": [1.5, 4.0, 10.0, 24.0],
+      "detail_weights": [0.10, 0.25, 0.35, 0.30],
+      "base_gain": 0.45,
+      "detail_gain": 1.0
+    },
+    {
+      "id": "bark",
+      "denoise_sigma": 1.3,
+      "illumination_sigma": 80.0,
+      "detail_scales": [2.0, 6.0, 16.0, 40.0],
+      "detail_weights": [0.05, 0.15, 0.40, 0.40],
+      "base_gain": 0.70,
+      "detail_gain": 0.9
+    }
+  ]
+}
