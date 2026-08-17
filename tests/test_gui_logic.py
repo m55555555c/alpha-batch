@@ -3,6 +3,7 @@ from pathlib import Path
 import pytest
 
 from alpha_batch.gui_logic import (
+    build_export_options,
     build_options,
     preset_choices_for_method,
     validate_selected_files,
@@ -41,3 +42,16 @@ def test_wood_method_has_independent_presets() -> None:
         "wood_bark",
     )
     assert build_options("wood_bark", "0.8", False, "0.15").preset == "wood_bark"
+
+
+def test_gui_builds_substance_export_options() -> None:
+    options = build_export_options("substance", "2048", "crop")
+    assert options.target == "substance"
+    assert options.size == 2048
+    assert options.frame == "crop"
+
+
+@pytest.mark.parametrize("size", ["512", "invalid"])
+def test_gui_rejects_invalid_substance_size(size: str) -> None:
+    with pytest.raises(ValueError):
+        build_export_options("substance", size, "fit")

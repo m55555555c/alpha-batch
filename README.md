@@ -1,9 +1,9 @@
 # alpha-batch
 
 `alpha-batch` converts JPG and PNG reference photographs into single-channel,
-16-bit grayscale TIFF height maps for use as ZBrush sculpting Alphas. It is a
+16-bit grayscale Alphas for ZBrush and Adobe Substance 3D Painter. It is a
 small CPU-only Python application with a command-line interface, a Windows GUI,
-and replaceable alpha-generation backends.
+replaceable alpha-generation backends, and target-specific exporters.
 
 The generated maps are artistic height approximations, not measured physical
 depth. Lighting, material color, and camera processing in a photograph can all
@@ -28,11 +28,39 @@ python -m pip install -e ".[dev]"
 ## Run
 
 Copy `.jpg`, `.jpeg`, or `.png` images into `input`, then run the default detail
-backend:
+backend and ZBrush target:
 
 ```powershell
 alpha-batch
 ```
+
+The default `zbrush` target preserves the source dimensions and writes the
+same 16-bit TIFF output as previous versions:
+
+```powershell
+alpha-batch --target zbrush
+```
+
+The `substance` target frames the generated float32 height map after material
+processing and writes a square, single-channel 16-bit PNG:
+
+```powershell
+alpha-batch --target substance --size 2048 --frame fit
+alpha-batch --target substance --size 2048 --frame crop
+```
+
+Substance sizes are `1024`, `2048`, and `4096`; the default is `2048`.
+Framing defaults to `crop`:
+
+- `crop` is the recommended default for brush stamps. It proportionally scales
+  the height map to fill the square and takes a center crop without stretching,
+  providing better square-area utilization and useful detail scale.
+- `fit` preserves the complete height map without cropping, centers it without
+  stretching, and fills unused space with black (`0.0`, no brush-mask effect).
+
+Fit padding is target-specific, is added after backend generation, and is
+never inverted. Existing Fur/Wood values—including their 0.5-oriented edge
+fade—are not remapped for Substance.
 
 For fur photographs:
 
@@ -105,9 +133,11 @@ Choose `wood` in the method list to reveal the separate `wood_grain`,
 `wood_balanced`, and `wood_bark` profiles. These profiles are implemented by a
 separate backend and do not modify the fur/detail algorithm.
 
-Choose output and failure folders, then click **生成 Alpha**. The GUI calls the
-same backend and processing code as the CLI. It does not launch or require
-ZBrush. Existing outputs remain collision-safe and are never overwritten.
+Choose a target, output and failure folders, then click **生成 Alpha**. Substance
+size and framing controls are enabled only for the Substance target. The GUI
+calls the same backend, exporter, and processing code as the CLI. It does not
+launch or require ZBrush. Existing outputs remain collision-safe and are never
+overwritten.
 
 ## Build the Windows application
 
@@ -134,8 +164,12 @@ another Windows computer. Python and ZBrush are not required on that computer.
 
 ## Output and failure behavior
 
-- Output files are uncompressed, single-channel 16-bit grayscale TIFF files.
-- Output dimensions match the EXIF-corrected input dimensions.
+- ZBrush outputs are uncompressed, single-channel 16-bit grayscale TIFF files
+  whose dimensions match the EXIF-corrected input dimensions.
+- Substance outputs are square, single-channel 16-bit grayscale PNG files at
+  the requested resolution.
+- All target framing and resizing operates on float32 height maps. Quantization
+  to unsigned 16-bit occurs only at final export.
 - Source images are never changed, moved, or deleted.
 - Existing outputs are never overwritten; `_2`, `_3`, and so on are appended.
 - A failed source is copied unchanged to `failed`, the reason is printed, and
@@ -151,7 +185,8 @@ The V0.1 detail backend performs these steps:
 4. Extract and blend several Gaussian difference bands.
 5. Normalize using robust low/high percentiles and clamp to 0..1.
 6. Apply strength, optional inversion, and edge fade toward neutral gray.
-7. Quantize only at export to unsigned 16-bit grayscale TIFF.
+7. Pass the unchanged float32 result to the selected target exporter.
+8. Quantize only at export to unsigned 16-bit grayscale TIFF or PNG.
 
 ## Import into ZBrush
 

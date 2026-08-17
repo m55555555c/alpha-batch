@@ -1,9 +1,0 @@
-Pillow<13,>=12.1
-numpy<3,>=2.3
-scipy<2,>=1.16
-
-[build]
-pyinstaller<7,>=6.16
-
-[dev]
-pytest<10,>=9

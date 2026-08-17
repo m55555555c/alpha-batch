@@ -12,20 +12,29 @@ from PIL import Image, ImageTk
 
 from alpha_batch.backends.base import create_backend
 from alpha_batch.gui_logic import (
+    build_export_options,
     build_options,
     preset_choices_for_method,
     validate_selected_files,
 )
-from alpha_batch.models import AlphaOptions, BatchResult
+from alpha_batch.models import (
+    DEFAULT_SUBSTANCE_FRAME,
+    DEFAULT_SUBSTANCE_SIZE,
+    SUBSTANCE_SIZES,
+    AlphaOptions,
+    BatchResult,
+    ExportOptions,
+)
 from alpha_batch.pipeline import process_files
 from alpha_batch.presets import PRESETS
+from alpha_batch.substance_exporter import create_exporter
 
 
 class AlphaBatchApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("Alpha Batch — ZBrush Alpha Generator")
-        self.root.geometry("880x650")
+        self.root.title("Alpha Batch — Alpha Generator")
+        self.root.geometry("880x720")
         self.root.minsize(760, 560)
 
         self.selected_files: list[Path] = []
@@ -39,6 +48,9 @@ class AlphaBatchApp:
         self.strength_var = tk.StringVar(value="0.8")
         self.invert_var = tk.BooleanVar(value=False)
         self.edge_fade_var = tk.StringVar(value="0.15")
+        self.target_var = tk.StringVar(value="zbrush")
+        self.size_var = tk.StringVar(value=str(DEFAULT_SUBSTANCE_SIZE))
+        self.frame_var = tk.StringVar(value=DEFAULT_SUBSTANCE_FRAME)
         self.status_var = tk.StringVar(value="請選擇 JPG 或 PNG 圖片。")
 
         self._build_ui()
@@ -51,7 +63,7 @@ class AlphaBatchApp:
         outer.columnconfigure(1, weight=2)
         outer.rowconfigure(1, weight=1)
 
-        title = ttk.Label(outer, text="ZBrush 16-bit Alpha Generator", font=("Segoe UI", 18, "bold"))
+        title = ttk.Label(outer, text="16-bit Alpha Generator", font=("Segoe UI", 18, "bold"))
         title.grid(row=0, column=0, columnspan=2, sticky="w", pady=(0, 12))
 
         files_frame = ttk.LabelFrame(outer, text="來源圖片", padding=10)
@@ -92,22 +104,48 @@ class AlphaBatchApp:
         ttk.Label(settings, text="Invert").grid(row=4, column=0, sticky="w", pady=6)
         ttk.Checkbutton(settings, variable=self.invert_var).grid(row=4, column=1, sticky="w", pady=6)
 
-        ttk.Separator(settings).grid(row=5, column=0, columnspan=2, sticky="ew", pady=8)
-        self._path_row(settings, 6, "輸出資料夾", self.output_var)
-        self._path_row(settings, 7, "失敗資料夾", self.failed_var)
+        self.target_combo = ttk.Combobox(
+            settings,
+            textvariable=self.target_var,
+            values=("zbrush", "substance"),
+            state="readonly",
+        )
+        self.target_combo.bind("<<ComboboxSelected>>", self._target_changed)
+        self._setting_row(settings, 5, "Target", self.target_combo)
+        self.size_combo = ttk.Combobox(
+            settings,
+            textvariable=self.size_var,
+            values=tuple(str(size) for size in SUBSTANCE_SIZES),
+            state="disabled",
+        )
+        self._setting_row(settings, 6, "Substance size", self.size_combo)
+        self.frame_combo = ttk.Combobox(
+            settings,
+            textvariable=self.frame_var,
+            values=("fit", "crop"),
+            state="disabled",
+        )
+        self._setting_row(settings, 7, "Substance frame", self.frame_combo)
+
+        ttk.Separator(settings).grid(row=8, column=0, columnspan=2, sticky="ew", pady=8)
+        self._path_row(settings, 9, "輸出資料夾", self.output_var)
+        self._path_row(settings, 10, "失敗資料夾", self.failed_var)
 
         note = ttk.Label(
             settings,
-            text="預設值使用目前確認的 fur 設定。\n輸出為原尺寸、單通道 16-bit TIFF。",
+            text=(
+                "預設值使用目前確認的 fur 設定。\n"
+                "ZBrush 輸出原尺寸 TIFF；Substance 輸出正方形 PNG。"
+            ),
             wraplength=260,
             foreground="#555555",
         )
-        note.grid(row=8, column=0, columnspan=2, sticky="w", pady=(12, 8))
+        note.grid(row=11, column=0, columnspan=2, sticky="w", pady=(12, 8))
 
         self.generate_button = ttk.Button(settings, text="生成 Alpha", command=self._start_generation)
-        self.generate_button.grid(row=9, column=0, columnspan=2, sticky="ew", pady=5)
+        self.generate_button.grid(row=12, column=0, columnspan=2, sticky="ew", pady=5)
         ttk.Button(settings, text="開啟輸出資料夾", command=self._open_output).grid(
-            row=10, column=0, columnspan=2, sticky="ew", pady=5
+            row=13, column=0, columnspan=2, sticky="ew", pady=5
         )
 
         footer = ttk.Frame(outer)
@@ -141,6 +179,11 @@ class AlphaBatchApp:
             self.preset_var.set("wood_grain")
         elif self.preset_var.get() not in choices:
             self.preset_var.set("fur")
+
+    def _target_changed(self, _event: object) -> None:
+        state = "readonly" if self.target_var.get() == "substance" else "disabled"
+        self.size_combo.configure(state=state)
+        self.frame_combo.configure(state=state)
 
     def _choose_folder(self) -> None:
         folder = filedialog.askdirectory()
@@ -199,6 +242,9 @@ class AlphaBatchApp:
                 self.preset_var.get(), self.strength_var.get(),
                 self.invert_var.get(), self.edge_fade_var.get(),
             )
+            export_options = build_export_options(
+                self.target_var.get(), self.size_var.get(), self.frame_var.get()
+            )
             output_dir = Path(self.output_var.get()).expanduser()
             failed_dir = Path(self.failed_var.get()).expanduser()
             method = self.method_var.get()
@@ -213,7 +259,7 @@ class AlphaBatchApp:
         self.status_var.set(f"正在處理 {len(sources)} 張圖片…")
         threading.Thread(
             target=self._worker,
-            args=(sources, output_dir, failed_dir, method, options),
+            args=(sources, output_dir, failed_dir, method, options, export_options),
             daemon=True,
         ).start()
 
@@ -224,9 +270,17 @@ class AlphaBatchApp:
         failed: Path,
         method: str,
         options: AlphaOptions,
+        export_options: ExportOptions,
     ) -> None:
         try:
-            result = process_files(sources, output, failed, create_backend(method), options)
+            result = process_files(
+                sources,
+                output,
+                failed,
+                create_backend(method),
+                options,
+                create_exporter(export_options),
+            )
             self.events.put(("done", result))
         except Exception as error:
             self.events.put(("error", f"{type(error).__name__}: {error}"))
