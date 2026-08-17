@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "alpha-batch"
 version = "0.2.0"
-description = "Batch generation of 16-bit ZBrush sculpting alphas from photographs"
+description = "Batch generation of 16-bit ZBrush and Substance sculpting alphas"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [

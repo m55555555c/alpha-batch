@@ -3,10 +3,18 @@ from __future__ import annotations
 from pathlib import Path
 
 from alpha_batch.image_io import SUPPORTED_EXTENSIONS
-from alpha_batch.models import AlphaOptions
+from alpha_batch.models import AlphaOptions, ExportOptions
 from alpha_batch.presets import PRESETS
 
 WOOD_PRESETS = ("wood_grain", "wood_balanced", "wood_bark")
+
+
+def build_export_options(target: str, size_text: str, frame: str) -> ExportOptions:
+    try:
+        size = int(size_text)
+    except ValueError as error:
+        raise ValueError("Substance size must be 1024, 2048, or 4096") from error
+    return ExportOptions(target=target, size=size, frame=frame)
 
 
 def validate_selected_files(paths: list[Path]) -> tuple[Path, ...]:

@@ -1,3 +1,0 @@
-[console_scripts]
-alpha-batch = alpha_batch.cli:main
-alpha-batch-gui = alpha_batch.gui:main

@@ -5,6 +5,7 @@ from PIL import Image
 
 from alpha_batch.models import AlphaOptions, AlphaResult
 from alpha_batch.pipeline import process_batch
+from alpha_batch.substance_exporter import SubstanceExporter
 
 
 class ConstantBackend:
@@ -95,3 +96,26 @@ def test_copies_unchanged_source_and_reports_reason_on_error(tmp_path: Path) -> 
     assert "RuntimeError: deliberate test failure" == result.failures[0].reason
     assert source.read_bytes() == original_bytes
     assert (tmp_path / "failed" / "broken.jpg").read_bytes() == original_bytes
+
+
+def test_substance_framing_happens_after_backend_generation(tmp_path: Path) -> None:
+    input_dir = tmp_path / "input"
+    input_dir.mkdir()
+    make_image(input_dir / "portrait.png", (20, 40))
+    backend = ConstantBackend()
+
+    result = process_batch(
+        input_dir,
+        tmp_path / "output",
+        tmp_path / "failed",
+        backend,
+        AlphaOptions(),
+        SubstanceExporter(size=1024, frame="fit"),
+    )
+
+    assert result.outputs == (tmp_path / "output" / "portrait.png",)
+    with Image.open(result.outputs[0]) as output:
+        assert output.size == (1024, 1024)
+        pixels = np.asarray(output)
+        assert np.all(pixels[:, :256] == 0)
+        assert np.all(pixels[:, 768:] == 0)
