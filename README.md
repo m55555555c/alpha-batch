@@ -50,12 +50,13 @@ alpha-batch --target substance --size 2048 --frame crop
 ```
 
 Substance sizes are `1024`, `2048`, and `4096`; the default is `2048`.
-Framing defaults to `fit`:
+Framing defaults to `crop`:
 
-- `fit` preserves the complete height map, centers it without stretching, and
-  fills unused space with black (`0.0`, no brush-mask effect).
-- `crop` proportionally scales the height map to fill the square and takes a
-  center crop without stretching.
+- `crop` is the recommended default for brush stamps. It proportionally scales
+  the height map to fill the square and takes a center crop without stretching,
+  providing better square-area utilization and useful detail scale.
+- `fit` preserves the complete height map without cropping, centers it without
+  stretching, and fills unused space with black (`0.0`, no brush-mask effect).
 
 Fit padding is target-specific, is added after backend generation, and is
 never inverted. Existing Fur/Wood values—including their 0.5-oriented edge

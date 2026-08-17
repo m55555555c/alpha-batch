@@ -7,7 +7,13 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from alpha_batch.models import ExportOptions, HeightMap
+from alpha_batch.models import (
+    DEFAULT_SUBSTANCE_FRAME,
+    DEFAULT_SUBSTANCE_SIZE,
+    SUBSTANCE_SIZES,
+    ExportOptions,
+    HeightMap,
+)
 
 
 def _resize_float32(height: HeightMap, size: tuple[int, int]) -> HeightMap:
@@ -22,7 +28,7 @@ def frame_height_map(height: HeightMap, size: int, frame: str) -> HeightMap:
     """Frame an already-generated height map for a square Substance Alpha."""
     if height.dtype != np.float32 or height.ndim != 2:
         raise TypeError("Substance framing requires a 2D float32 height map")
-    if size not in {1024, 2048, 4096}:
+    if size not in SUBSTANCE_SIZES:
         raise ValueError("Substance size must be 1024, 2048, or 4096")
     if frame not in {"fit", "crop"}:
         raise ValueError("Substance framing must be 'fit' or 'crop'")
@@ -76,7 +82,11 @@ def save_height_png_16bit(height: HeightMap, path: Path) -> None:
 class SubstanceExporter:
     extension = ".png"
 
-    def __init__(self, size: int = 2048, frame: str = "fit") -> None:
+    def __init__(
+        self,
+        size: int = DEFAULT_SUBSTANCE_SIZE,
+        frame: str = DEFAULT_SUBSTANCE_FRAME,
+    ) -> None:
         options = ExportOptions(target="substance", size=size, frame=frame)
         self.size = options.size
         self.frame = options.frame

@@ -102,6 +102,12 @@ def test_writes_real_single_channel_16bit_png_and_reopens_it(tmp_path: Path) -> 
         assert np.unique(pixels).size > 256
 
 
+def test_substance_exporter_defaults_to_crop() -> None:
+    exporter = SubstanceExporter()
+    assert exporter.size == 2048
+    assert exporter.frame == "crop"
+
+
 @pytest.mark.parametrize("size", [1024, 2048, 4096])
 def test_substance_exporter_uses_requested_resolution(tmp_path: Path, size: int) -> None:
     path = tmp_path / f"alpha_{size}.png"

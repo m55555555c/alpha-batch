@@ -7,6 +7,9 @@ import numpy as np
 from numpy.typing import NDArray
 
 HeightMap = NDArray[np.float32]
+SUBSTANCE_SIZES = (1024, 2048, 4096)
+DEFAULT_SUBSTANCE_SIZE = 2048
+DEFAULT_SUBSTANCE_FRAME = "crop"
 
 
 @dataclass(frozen=True)
@@ -20,13 +23,13 @@ class AlphaOptions:
 @dataclass(frozen=True)
 class ExportOptions:
     target: str = "zbrush"
-    size: int = 2048
-    frame: str = "fit"
+    size: int = DEFAULT_SUBSTANCE_SIZE
+    frame: str = DEFAULT_SUBSTANCE_FRAME
 
     def __post_init__(self) -> None:
         if self.target not in {"zbrush", "substance"}:
             raise ValueError(f"Unknown export target '{self.target}'")
-        if self.size not in {1024, 2048, 4096}:
+        if self.size not in SUBSTANCE_SIZES:
             raise ValueError("Substance size must be 1024, 2048, or 4096")
         if self.frame not in {"fit", "crop"}:
             raise ValueError("Substance framing must be 'fit' or 'crop'")

@@ -5,7 +5,13 @@ from pathlib import Path
 from typing import Sequence
 
 from alpha_batch.backends.base import create_backend
-from alpha_batch.models import AlphaOptions, ExportOptions
+from alpha_batch.models import (
+    DEFAULT_SUBSTANCE_FRAME,
+    DEFAULT_SUBSTANCE_SIZE,
+    SUBSTANCE_SIZES,
+    AlphaOptions,
+    ExportOptions,
+)
 from alpha_batch.pipeline import process_batch
 from alpha_batch.presets import PRESETS
 from alpha_batch.gui_logic import WOOD_PRESETS
@@ -41,7 +47,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--size",
         type=int,
-        choices=(1024, 2048, 4096),
+        choices=SUBSTANCE_SIZES,
         default=None,
         help="Substance output size; defaults to 2048",
     )
@@ -49,7 +55,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--frame",
         choices=("fit", "crop"),
         default=None,
-        help="Substance framing mode; defaults to fit",
+        help="Substance framing mode; defaults to crop",
     )
     return parser
 
@@ -61,8 +67,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             raise ValueError("--size and --frame are only valid with --target substance")
         export_options = ExportOptions(
             target=args.target,
-            size=2048 if args.size is None else args.size,
-            frame="fit" if args.frame is None else args.frame,
+            size=DEFAULT_SUBSTANCE_SIZE if args.size is None else args.size,
+            frame=DEFAULT_SUBSTANCE_FRAME if args.frame is None else args.frame,
         )
         options = AlphaOptions(
             preset=args.preset,

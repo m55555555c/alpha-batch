@@ -17,7 +17,14 @@ from alpha_batch.gui_logic import (
     preset_choices_for_method,
     validate_selected_files,
 )
-from alpha_batch.models import AlphaOptions, BatchResult, ExportOptions
+from alpha_batch.models import (
+    DEFAULT_SUBSTANCE_FRAME,
+    DEFAULT_SUBSTANCE_SIZE,
+    SUBSTANCE_SIZES,
+    AlphaOptions,
+    BatchResult,
+    ExportOptions,
+)
 from alpha_batch.pipeline import process_files
 from alpha_batch.presets import PRESETS
 from alpha_batch.substance_exporter import create_exporter
@@ -42,8 +49,8 @@ class AlphaBatchApp:
         self.invert_var = tk.BooleanVar(value=False)
         self.edge_fade_var = tk.StringVar(value="0.15")
         self.target_var = tk.StringVar(value="zbrush")
-        self.size_var = tk.StringVar(value="2048")
-        self.frame_var = tk.StringVar(value="fit")
+        self.size_var = tk.StringVar(value=str(DEFAULT_SUBSTANCE_SIZE))
+        self.frame_var = tk.StringVar(value=DEFAULT_SUBSTANCE_FRAME)
         self.status_var = tk.StringVar(value="請選擇 JPG 或 PNG 圖片。")
 
         self._build_ui()
@@ -108,7 +115,7 @@ class AlphaBatchApp:
         self.size_combo = ttk.Combobox(
             settings,
             textvariable=self.size_var,
-            values=("1024", "2048", "4096"),
+            values=tuple(str(size) for size in SUBSTANCE_SIZES),
             state="disabled",
         )
         self._setting_row(settings, 6, "Substance size", self.size_combo)

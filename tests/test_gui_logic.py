@@ -45,10 +45,10 @@ def test_wood_method_has_independent_presets() -> None:
 
 
 def test_gui_builds_substance_export_options() -> None:
-    options = build_export_options("substance", "2048", "fit")
+    options = build_export_options("substance", "2048", "crop")
     assert options.target == "substance"
     assert options.size == 2048
-    assert options.frame == "fit"
+    assert options.frame == "crop"
 
 
 @pytest.mark.parametrize("size", ["512", "invalid"])
